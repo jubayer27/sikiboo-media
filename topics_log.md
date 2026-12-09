@@ -15,3 +15,7 @@
 - GROUP: Writing Task 2 — 3 quick tips (text)
 - GROUP: Open Q&A prompt (text)
 - GROUP: Fake agent / scam warning signs (text)
+- PAGE: Speaking Part 1 — A-R-E formula to extend answers (text)
+- PAGE: Writing Task 1 Academic — the overview paragraph (text)
+- GROUP: 4 things to check before choosing a Malaysian university (MQA, cost, entry req, location) (text)
+- GROUP: 4-week IELTS study plan (text)

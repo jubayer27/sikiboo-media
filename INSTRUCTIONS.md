@@ -1,6 +1,6 @@
 # Sikiboo social media automation — playbook for each scheduled run
 
-Every run fills the Buffer queues for the next ~4 days. Follow this file exactly.
+Every run fills the Buffer queues for the next 3 days (3 posts per day per channel). Follow this file exactly.
 
 ## Accounts (Buffer, organization "My organization")
 - organizationId: `6b18cdd135b9ee126ff0ee98` (free plan: max **10 queued posts per channel**)
@@ -12,21 +12,22 @@ Every run fills the Buffer queues for the next ~4 days. Follow this file exactly
 | Slot | Bangladesh | dueAt (Malaysia) |
 |---|---|---|
 | A | 1:00 PM | `T15:00:00+08:00` |
-| B | 7:00 PM (main slot) | `T21:00:00+08:00` |
-| C (3-post days only) | 9:00 PM | `T23:00:00+08:00` |
+| B | 4:00 PM | `T18:00:00+08:00` |
+| C | 7:00 PM (main slot) | `T21:00:00+08:00` |
 
-Pattern per channel for a 4-day batch: 3, 2, 3, 2 posts = **10 posts**.
+**3 posts per day per channel, every day.** A 3-day batch = **9 posts per channel** (fits the 10-post queue limit).
+Put the strongest post (graphic or Reel) in the 7:00 PM slot.
 
 ## How many to schedule (never exceed 10 queued per channel)
 1. `list_posts` with `status: ["scheduled"]` for each channel. Count = queued.
 2. Start date = the Malaysia date after the latest scheduled post on that channel; if none are queued, start today, skipping any slot less than 1 hour from now.
-3. Fill slots day by day (pattern 3,2,3,2) until the channel has 10 queued or 4 days are covered. Free slots = 10 − queued.
+3. Fill all 3 slots day by day until the channel has 10 queued or 3 days are covered. Free slots = 10 − queued. Never leave a day with fewer than 3 posts unless the 10-post limit stops you.
 
 ## Content rules
 - Language: **Bangla + English mix** (Bangla sentences, English IELTS/academic terms), like week1/posts.md. Friendly, helpful, emoji bullets, 3–5 hashtags.
 - **Sikiboo page** = IELTS only: Writing (Task 1 & 2), Speaking (Parts 1–3, cue cards), Reading (question types), Listening (traps/question types), vocabulary, grammar, time management, practice questions, myths. End some posts with an engagement question.
 - **Group** = study in Malaysia + IELTS: visa/EMGS process, documents, intakes, choosing universities, scholarships (general), accommodation & living tips, part-time work rules (only if verified this run), scam warnings, Q&A prompts, IELTS tips, sharing Sikiboo tips. Brand: Uniapply Online × Sikiboo.
-- Per channel per batch of 10: Sikiboo ≈ 4 graphics + 1 Reel + 5 text. Group ≈ 2 graphics + 8 text (Reel optional — may reuse the page Reel as a normal video post).
+- Per channel per batch of 9: Sikiboo ≈ 3 graphics + 1 Reel + 5 text. Group ≈ 2 graphics + 7 text (Reel optional — may reuse the page Reel as a normal video post).
 - **Facts:** Never invent numbers, fees, deadlines or rules. For any Malaysia-specific fact, WebSearch it this run and keep it general ("প্রায়", "সাধারণত", "check the university's official website"). No specific fees unless verified from an official source this run.
 - **No repeats:** read `topics_log.md` first; pick topics not used in the last 60 entries. Append every new post's topic to it.
 
