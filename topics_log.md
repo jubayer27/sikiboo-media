@@ -1,0 +1,17 @@
+# Topics already posted (newest last) — avoid repeating
+
+## Batch week1 (10–16 Dec 2026)
+- PAGE: Writing Task 2 — 4-paragraph structure (graphic)
+- PAGE: Speaking — 5 common mistakes (text)
+- PAGE: Listening — 3 traps: correction, distractor, spelling (Reel)
+- PAGE: Reading — True/False/Not Given (graphic)
+- PAGE: Vocabulary — linking words for Band 7+ (graphic)
+- PAGE: Speaking Part 2 cue card — "a useful skill you learned" (text)
+- PAGE: Academic vs General Training (graphic)
+- GROUP: How the Malaysia student visa works — EMGS steps (text)
+- GROUP: IELTS score ranges for Malaysian universities (graphic)
+- GROUP: University application document checklist (text)
+- GROUP: Intakes and when to apply (text)
+- GROUP: Writing Task 2 — 3 quick tips (text)
+- GROUP: Open Q&A prompt (text)
+- GROUP: Fake agent / scam warning signs (text)
