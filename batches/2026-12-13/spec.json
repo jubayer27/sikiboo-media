@@ -1,0 +1,14 @@
+{
+  "posts": [
+    {"name": "s8_matching_headings", "brand": "sikiboo", "tag": "IELTS READING",
+     "title_html": "Matching<br><span>Headings</span> — 4 steps",
+     "sub": "সবচেয়ে কঠিন question type-টা সহজ করুন",
+     "items": [
+       ["1", "Headings আগে পড়ুন", "Key word underline করুন, similar headings আলাদা করুন"],
+       ["2", "Paragraph-এর main idea", "প্রথম ও শেষ sentence-এ সাধারণত মূল কথা থাকে"],
+       ["3", "Details-এ আটকাবেন না", "একটা number বা name মিললেই সেটা heading না"],
+       ["4", "Easy ones first", "নিশ্চিত answer আগে দিন, বাকি option কমে যাবে"]
+     ],
+     "note": "💡 Heading পুরো paragraph-এর <b>summary</b> — শুধু একটা line-এর না।"}
+  ]
+}

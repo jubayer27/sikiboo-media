@@ -19,3 +19,7 @@
 - PAGE: Writing Task 1 Academic — the overview paragraph (text)
 - GROUP: 4 things to check before choosing a Malaysian university (MQA, cost, entry req, location) (text)
 - GROUP: 4-week IELTS study plan (text)
+
+## Batch 2026-12-13 (13 Dec 2026 — only 1 free slot per channel)
+- PAGE: Reading — Matching Headings, 4 steps (graphic)
+- GROUP: Medical insurance is compulsory for international students (EMGS) (text)
