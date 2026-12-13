@@ -1,0 +1,189 @@
+{
+ "posts": [
+  {
+   "name": "s9_task1_trends",
+   "brand": "sikiboo",
+   "tag": "IELTS WRITING TASK 1",
+   "title_html": "Line graph-এর<br><span>trend vocabulary</span>",
+   "sub": "একই word বারবার না — variety দেখান",
+   "items": [
+    [
+     "↗",
+     "Increase",
+     "rise · grow · climb · surge (দ্রুত বাড়লে)"
+    ],
+    [
+     "↘",
+     "Decrease",
+     "fall · drop · decline · plunge (দ্রুত কমলে)"
+    ],
+    [
+     "→",
+     "No change",
+     "remain stable · level off · plateau"
+    ],
+    [
+     "〰",
+     "Up &amp; down",
+     "fluctuate · peak at · hit a low of"
+    ]
+   ],
+   "note": "💡 Degree যোগ করুন: <b>sharply, gradually, slightly, steadily</b>"
+  },
+  {
+   "name": "s10_cue_card_notes",
+   "brand": "sikiboo",
+   "tag": "IELTS SPEAKING PART 2",
+   "title_html": "১ মিনিটের<br><span>preparation</span> কাজে লাগান",
+   "sub": "পুরো sentence না — শুধু keyword লিখুন",
+   "items": [
+    [
+     "1",
+     "Bullet points দেখুন",
+     "Cue card-এর প্রতিটি point-এর জন্য ১–২টা keyword"
+    ],
+    [
+     "2",
+     "Story ঠিক করুন",
+     "একটা real experience বাছুন — বানানো story-তে আটকে যাবেন"
+    ],
+    [
+     "3",
+     "Details যোগ করুন",
+     "When, where, who, feelings — এতেই ২ মিনিট হয়ে যাবে"
+    ],
+    [
+     "4",
+     "শেষ line ভাবুন",
+     "কেন এটা আপনার কাছে important — দিয়ে শেষ করুন"
+    ]
+   ],
+   "note": "⏱️ Examiner না থামানো পর্যন্ত কথা চালিয়ে যান।"
+  },
+  {
+   "name": "s11_paraphrasing",
+   "brand": "sikiboo",
+   "tag": "IELTS WRITING",
+   "title_html": "Paraphrasing-এর<br><span>৪টি technique</span>",
+   "sub": "Question copy করলে Band কাটে",
+   "items": [
+    [
+     "1",
+     "Synonyms",
+     "children → young people · important → crucial"
+    ],
+    [
+     "2",
+     "Word form",
+     "economy grows → economic growth"
+    ],
+    [
+     "3",
+     "Active ↔ Passive",
+     "People use phones → Phones are used"
+    ],
+    [
+     "4",
+     "Sentence order",
+     "Clause-এর জায়গা বদলান: Because…, → …because"
+    ]
+   ],
+   "note": "💡 ২টা technique একসাথে use করলে paraphrase সবচেয়ে natural হয়।"
+  },
+  {
+   "name": "g9_first_week",
+   "brand": "uniapply",
+   "tag": "STUDY IN MALAYSIA",
+   "title_html": "Malaysia পৌঁছে<br><span>প্রথম সপ্তাহের</span> কাজ",
+   "sub": "Arrival-এর পর এগুলো মিস করবেন না",
+   "items": [
+    [
+     "1",
+     "Medical screening",
+     "EMGS panel clinic-এ — arrival-এর ৭ working days-এর মধ্যে"
+    ],
+    [
+     "2",
+     "Passport জমা দিন",
+     "University-র international office-এ Student Pass endorsement-এর জন্য"
+    ],
+    [
+     "3",
+     "Registration ও orientation",
+     "Course registration আর orientation week attend করুন"
+    ],
+    [
+     "4",
+     "Local SIM ও bank",
+     "যোগাযোগ আর খরচ manage করার জন্য"
+    ]
+   ],
+   "note": "⚠️ Screening ছাড়া Student Pass endorsement হয় না।"
+  },
+  {
+   "name": "g10_part_time_rules",
+   "brand": "uniapply",
+   "tag": "PART-TIME WORK",
+   "title_html": "Student হিসেবে<br><span>part-time কাজ</span> — নিয়ম",
+   "sub": "Education Malaysia-র official FAQ অনুযায়ী",
+   "items": [
+    [
+     "1",
+     "কখন?",
+     "শুধু semester break / ৭ দিনের বেশি ছুটিতে"
+    ],
+    [
+     "2",
+     "কত ঘণ্টা?",
+     "সপ্তাহে সর্বোচ্চ 20 ঘণ্টা, Student Pass valid থাকতে হবে"
+    ],
+    [
+     "3",
+     "Approval",
+     "University-র মাধ্যমে Immigration-এর আগাম অনুমতি লাগে"
+    ],
+    [
+     "4",
+     "কোথায়?",
+     "Restaurant, petrol kiosk, minimarket, hotel, campus (কিছু role নিষেধ)"
+    ]
+   ],
+   "note": "⚠️ কাজ শুরুর আগে international office-এ confirm করুন।"
+  }
+ ],
+ "reels": [
+  {
+   "name": "r2_reading_time",
+   "slides": [
+    {
+     "tag": "IELTS READING",
+     "title_html": "60 মিনিটে<br><span>3 passage</span><br>শেষ করবেন কীভাবে?",
+     "sub": "Time management-এর ৩টি rule 👇"
+    },
+    {
+     "big": "01",
+     "title_html": "প্রতি passage<br><span>~20 মিনিট</span>",
+     "sub": "Passage 3 সবচেয়ে কঠিন — ওর জন্য একটু বেশি সময় রাখুন",
+     "note": "⏱️ ঘড়ি দেখে চলুন"
+    },
+    {
+     "big": "02",
+     "title_html": "আগে<br><span>questions</span> পড়ুন",
+     "sub": "তারপর skim করুন, scan করে answer খুঁজুন",
+     "note": "💡 পুরো passage মুখস্থ পড়ার দরকার নেই"
+    },
+    {
+     "big": "03",
+     "title_html": "আটকে গেলে<br><span>skip</span> করুন",
+     "sub": "একটা question-এ ২ মিনিটের বেশি না — পরে ফিরে আসুন",
+     "note": "✅ কোনো answer ফাঁকা রাখবেন না"
+    },
+    {
+     "title_html": "Save করুন &amp;<br><span>practise</span> daily ✅",
+     "sub": "আরও IELTS tips-এর জন্য follow করুন",
+     "note": "📚 Sikiboo — IELTS tips every day"
+    }
+   ]
+  }
+ ]
+}
