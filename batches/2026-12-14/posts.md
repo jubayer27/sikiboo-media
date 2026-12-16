@@ -119,7 +119,7 @@ Full Reel দেখুন আর বন্ধুকে tag করুন যা�
 
 #Sikiboo #IELTSMyths #IELTSTips
 
-### P9 — Wed 16 Dec, C — graphic: s11_paraphrasing.png
+### P9 — Wed 16 Dec, C — REEL: ../2026-12-17/r4_paraphrasing.mp4 (replaced graphic s11_paraphrasing.png)
 🔁 Paraphrasing — IELTS Writing আর Speaking দুটোরই secret weapon!
 
 Question হুবহু copy করলে examiner সেই words count করেন না, আর Lexical Resource-এ score কমে।

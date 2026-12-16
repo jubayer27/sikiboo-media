@@ -16,7 +16,7 @@ Every run fills the Buffer queues for the next 3 days (3 posts per day per chann
 | C | 7:00 PM (main slot) | `T21:00:00+08:00` |
 
 **3 posts per day per channel, every day.** A 3-day batch = **9 posts per channel** (fits the 10-post queue limit).
-Put the strongest post (graphic or Reel) in the 7:00 PM slot.
+Put the strongest post in the 7:00 PM slot (Sikiboo page: the daily Reel; Group: a graphic).
 
 ## How many to schedule (never exceed 10 queued per channel)
 1. `list_posts` with `status: ["scheduled"]` for each channel. Count = queued.
@@ -27,7 +27,8 @@ Put the strongest post (graphic or Reel) in the 7:00 PM slot.
 - Language: **Bangla + English mix** (Bangla sentences, English IELTS/academic terms), like week1/posts.md. Friendly, helpful, emoji bullets, 3–5 hashtags.
 - **Sikiboo page** = IELTS only: Writing (Task 1 & 2), Speaking (Parts 1–3, cue cards), Reading (question types), Listening (traps/question types), vocabulary, grammar, time management, practice questions, myths. End some posts with an engagement question.
 - **Group** = study in Malaysia + IELTS: visa/EMGS process, documents, intakes, choosing universities, scholarships (general), accommodation & living tips, part-time work rules (only if verified this run), scam warnings, Q&A prompts, IELTS tips, sharing Sikiboo tips. Brand: Uniapply Online × Sikiboo.
-- Per channel per batch of 9: Sikiboo ≈ 3 graphics + 1 Reel + 5 text. Group ≈ 2 graphics + 7 text (Reel optional — may reuse the page Reel as a normal video post).
+- **Sikiboo page: exactly 1 Reel every day** (owner's rule, 16 Dec 2026), normally in the 7:00 PM slot. If the 10-post limit leaves a day only partly filled, put that day's Reel in one of the slots you can fill; if a day already has a Reel queued or sent, don't add a second.
+- Per channel per batch of 9: Sikiboo ≈ 3 Reels (1 per day) + 2–3 graphics + 3–4 text. Group ≈ 2 graphics + 7 text (Reel optional — may reuse the page Reel as a normal video post).
 - **Facts:** Never invent numbers, fees, deadlines or rules. For any Malaysia-specific fact, WebSearch it this run and keep it general ("প্রায়", "সাধারণত", "check the university's official website"). No specific fees unless verified from an official source this run.
 - **No repeats:** read `topics_log.md` first; pick topics not used in the last 60 entries. Append every new post's topic to it.
 

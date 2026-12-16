@@ -83,7 +83,7 @@ Save করুন 📌 আর আপনার speaking partner-কে tag কর
 
 #Sikiboo #IELTSReading #SummaryCompletion #IELTSTips
 
-### P6 — Fri 18 Dec, C — graphic: s13_process_diagram.png
+### P6 — Fri 18 Dec, C — REEL: r5_process_diagram.mp4 (replaced graphic s13_process_diagram.png)
 ⚙️ Writing Task 1-এ Process Diagram এলে ভয় পান? ৪টি step মনে রাখলেই সহজ!
 
 1️⃣ Introduction — question-টা paraphrase করুন
@@ -97,7 +97,7 @@ Save করুন 📌 আর আপনার speaking partner-কে tag কর
 
 #Sikiboo #IELTSWriting #WritingTask1 #ProcessDiagram
 
-### P7 — Sat 19 Dec, A — graphic: s14_grammar_errors.png
+### P7 — Sat 19 Dec, A — REEL: r6_grammar_errors.mp4 (replaced graphic s14_grammar_errors.png)
 🔍 এই ৪টি grammar ভুল আপনিও করেন?
 
 1️⃣ ❌ People thinks → ✅ People think
