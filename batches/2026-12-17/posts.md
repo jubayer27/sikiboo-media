@@ -84,7 +84,7 @@ Save করুন 📌 আর আপনার speaking partner-কে tag কর
 #Sikiboo #IELTSReading #SummaryCompletion #IELTSTips
 
 ### P6 — Fri 18 Dec, C — graphic: s13_process_diagram.png
-⚙️ Writing Task 1-এ Process Diagram আসলে ভয় পান? আসলে এটা ৪টি step-এর খেলা!
+⚙️ Writing Task 1-এ Process Diagram এলে ভয় পান? ৪টি step মনে রাখলেই সহজ!
 
 1️⃣ Introduction — question-টা paraphrase করুন
 2️⃣ Overview — মোট কয়টা stage, কোথায় শুরু আর কোথায় শেষ
