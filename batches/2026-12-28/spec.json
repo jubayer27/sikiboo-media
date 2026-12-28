@@ -1,0 +1,57 @@
+{"posts":[
+{"name":"s20_referencing","brand":"sikiboo","tag":"IELTS WRITING · COHESION","title_html":"Linking word ছাড়াই<br><span>cohesion</span> বাড়ান","sub":"Moreover, Furthermore বারবার লিখলে CC-তে mark কমে","items":[
+["1","this / these + noun","“This problem…”, “These changes…”"],
+["2","Pronoun","it, they, them — একই noun বারবার না"],
+["3","Synonym","children → young people → the younger generation"],
+["4","such / the former / the latter","“Such measures…”, “the latter option…”"]],
+"note":"✏️ Cars pollute the air. <b>This</b> is why <b>they</b> should be taxed."},
+{"name":"s21_education_vocab","brand":"sikiboo","tag":"IELTS VOCABULARY","title_html":"<span>Education</span><br>topic vocabulary","sub":"Task 2 ও Speaking Part 3-এ খুব common topic","items":[
+["1","Tuition fees","student loans · free higher education"],
+["2","Academic performance","exam results · rote learning"],
+["3","Practical skills","critical thinking · problem-solving"],
+["4","Online learning","distance education · e-learning platforms"]],
+"note":"✏️ <b>Rote learning</b> may improve <b>exam results</b>, but it rarely builds <b>critical thinking</b>."},
+{"name":"s22_present_perfect","brand":"sikiboo","tag":"IELTS GRAMMAR","title_html":"<span>Present Perfect</span><br>নাকি Past Simple?","sub":"Speaking-এ সবচেয়ে বেশি গুলিয়ে যায় এই দুটো","items":[
+["1","Past Simple","নির্দিষ্ট অতীত সময় — I visited Cox's Bazar <b>last year</b>."],
+["2","Present Perfect","সময় বলা নেই — I <b>have visited</b> Sylhet twice."],
+["3","for / since","I <b>have lived</b> in Dhaka <b>since</b> 2015."],
+["4","yesterday, ago, in 2020","এগুলোর সাথে Present Perfect নয় ❌"]],
+"note":"💡 “Have you ever…?” প্রশ্নের উত্তর শুরু করুন Present Perfect দিয়ে, details দিন Past Simple-এ।"},
+{"name":"g19_public_private","brand":"uniapply","tag":"CHOOSING A UNIVERSITY","title_html":"Public নাকি <span>Private</span><br>university?","sub":"Malaysia-তে দুই ধরনেই international student পড়ে","items":[
+["1","Application","Public: প্রতিটির নিজস্ব online system · Private: সাধারণত বেশি flexible"],
+["2","Intake","Public: মূলত Sep/Oct ও Feb/Mar · Private: অনেকে আরও intake দেয়"],
+["3","Cost","সাধারণত public-এ tuition কম — official fee page দেখুন"],
+["4","Foreign degree","Branch campus ও partner programme মূলত private-এ"]],
+"note":"✅ যেটাই বাছুন — course MQA accredited কিনা আগে check করুন।"},
+{"name":"g20_enquiry_email","brand":"uniapply","tag":"CONTACTING A UNIVERSITY","title_html":"University-কে<br><span>professional email</span>","sub":"দ্রুত ও পরিষ্কার উত্তর পেতে ৪টি অংশ","items":[
+["1","Clear subject","Enquiry: BSc Computer Science, Sep 2027 intake"],
+["2","Short intro","নাম, দেশ, current qualification"],
+["3","Numbered questions","Entry requirement, IELTS score, scholarship"],
+["4","Polite closing","Thank you for your time. Kind regards, Name"]],
+"note":"⚠️ “hi bro”, শুধু “info?” বা voice message না — formal English-এ লিখুন।"},
+{"name":"g21_new_year_plan","brand":"uniapply","tag":"PLAN FOR 2027","title_html":"২০২৭-এ Malaysia?<br><span>January-তেই</span> শুরু করুন","sub":"নতুন বছরের ৪টি কাজ ✅","items":[
+["1","Passport","মেয়াদ দেখুন — কম থাকলে এখনই renew"],
+["2","IELTS date","Target score ঠিক করে test book করুন"],
+["3","Shortlist","৩–৫টি university ও course বেছে নিন"],
+["4","Documents","Certificate, transcript-এর clear scan রাখুন"]],
+"note":"💬 আপনার ২০২৭-এর প্রথম goal কী? Comment করুন!"}
+],"reels":[
+{"name":"r13_task1_table","slides":[
+{"tag":"IELTS WRITING TASK 1","title_html":"<span>Table</span> এসেছে?<br>সব number<br>লিখবেন না!","sub":"৩ step-এ table report 👇"},
+{"big":"01","title_html":"Data<br><span>group</span> করুন","sub":"একই রকম trend বা category একসাথে","note":"💡 Row ধরে ধরে না — pattern ধরে লিখুন"},
+{"big":"02","title_html":"<span>Highest</span> ও<br><span>lowest</span> দেখান","sub":"সবচেয়ে বড়, সবচেয়ে ছোট, বড় পার্থক্য","note":"✏️ “Japan had <b>by far the highest</b> figure.”"},
+{"big":"03","title_html":"Number<br><span>select</span> করুন","sub":"প্রতিটা point-এ ১–২টা figure-ই যথেষ্ট","note":"⚠️ নিজের মত বা কারণ লিখবেন না"},
+{"title_html":"Overview আগে,<br>details <span>পরে</span> ✅","sub":"Save করুন &amp; একটা table practice করুন","note":"📚 Sikiboo — IELTS tips every day"}]},
+{"name":"r14_idioms","slides":[
+{"tag":"IELTS SPEAKING","title_html":"<span>Idiom</span> দিলেই<br>Band 7?<br>না!","sub":"Idiom ব্যবহারের ৩টি নিয়ম 👇"},
+{"big":"01","title_html":"জোর করে<br><span>ঢোকাবেন না</span>","sub":"মুখস্থ idiom শুনলেই examiner বোঝেন","note":"❌ “It's raining cats and dogs” — রোদের দিনের গল্পে!"},
+{"big":"02","title_html":"<span>অর্থ</span> ও<br>context জানুন","sub":"ভুল জায়গায় idiom = ভুল vocabulary","note":"✏️ “Learning to drive was <b>a piece of cake</b> for me.”"},
+{"big":"03","title_html":"<span>Natural</span><br>phrase বেছে নিন","sub":"get the hang of · keep in touch · on the go","note":"💡 Collocation আর phrasal verb-ও LR বাড়ায়"},
+{"title_html":"কম, কিন্তু<br><span>সঠিক</span> ✅","sub":"Save করুন &amp; আজ একটা idiom practice করুন","note":"📚 Sikiboo — IELTS tips every day"}]},
+{"name":"r15_spelling","slides":[
+{"tag":"IELTS SPELLING","title_html":"এই শব্দগুলো<br>প্রায় সবাই<br><span>ভুল</span> লেখে!","sub":"Listening, Reading, Writing — সব জায়গায় mark কাটে 👇"},
+{"big":"01","title_html":"<span>accommodation</span>","sub":"double c, double m","note":"❌ accomodation"},
+{"big":"02","title_html":"<span>environment</span><br><span>government</span>","sub":"মাঝের n ভুলবেন না","note":"❌ enviroment · goverment"},
+{"big":"03","title_html":"<span>necessary</span><br><span>definitely</span>","sub":"one c, double s · …nite…","note":"❌ neccessary · definately"},
+{"title_html":"Comment-এ লিখুন<br>আপনার <span>কঠিন</span> শব্দ ✅","sub":"Save করুন &amp; ১০ বার লিখে practice করুন","note":"📚 Sikiboo — IELTS tips every day"}]}
+]}
