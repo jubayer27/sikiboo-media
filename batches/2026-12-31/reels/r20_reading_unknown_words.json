@@ -1,0 +1,105 @@
+{
+ "name": "r20_reading_unknown_words",
+ "tag": "IELTS READING",
+ "seed": 20,
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "book",
+   "head": "অচেনা word দেখে<br><em>থেমে যান?</em>",
+   "lines": [
+    {
+     "say": "Reading passage-এ অচেনা word দেখলেই থেমে যান? এতেই সবচেয়ে বেশি সময় নষ্ট হয়!",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "01",
+   "icon": "target",
+   "title": "সব word <em>জানা লাগে না</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "প্রতিটা অচেনা word-এ আটকে থাকা",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "Question-এর সাথে মেলে এমন অংশে focus",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Answer খুঁজতে প্রতিটা word জানার দরকার নেই।",
+     "emo": "warm"
+    },
+    {
+     "say": "শুধু question-এর সাথে যে অংশ মেলে, সেখানে মন দিন।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "02",
+   "icon": "bulb",
+   "title": "Context থেকে <em>আন্দাজ</em>",
+   "cards": [
+    {
+     "kind": "good",
+     "text": "“The drought was so <b>severe</b> that crops died.”",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "crops died → severe মানে তীব্র, খারাপ কিছু",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "আশেপাশের sentence দেখে word-এর মানে আন্দাজ করুন।",
+     "emo": "curious"
+    },
+    {
+     "say": "যেমন, crops died দেখে বোঝা যায় severe মানে তীব্র, খারাপ কিছু।",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "03",
+   "icon": "book",
+   "title": "Positive <em>না</em> negative?",
+   "cards": [
+    {
+     "kind": "good",
+     "text": "অনেক সময় শুধু এটুকু বুঝলেই answer মিলে যায়",
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "say": "অনেক সময় শুধু এটুকু বুঝলেই চলে, word টা positive না negative।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "book",
+   "question": "Reading-এ আপনার বড় সমস্যা কী — সময় না vocabulary?",
+   "lines": [
+    {
+     "say": "Reading-এ আপনার সবচেয়ে বড় সমস্যা কী, সময় না vocabulary? Comment করুন, আর Sikiboo follow করুন!",
+     "emo": "curious"
+    }
+   ]
+  }
+ ],
+ "voice": "Puck"
+}

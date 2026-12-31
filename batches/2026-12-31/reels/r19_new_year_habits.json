@@ -1,0 +1,72 @@
+{
+ "name": "r19_new_year_habits",
+ "tag": "NEW YEAR 2027",
+ "seed": 19,
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "calendar",
+   "head": "২০২৭-এ<br><em>Band 7</em> চান?",
+   "lines": [
+    {
+     "say": "২০২৭-এ IELTS-এ Band 7 চান? তাহলে আজ থেকেই এই চারটা অভ্যাস শুরু করুন!",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "icon": "target",
+   "title": "৪টি <em>daily habit</em>",
+   "items": [
+    "১৫ মিনিট English শোনা",
+    "১টা Reading passage, ঘড়ি ধরে",
+    "৫টা নতুন word, নিজের sentence-এ",
+    "২ মিনিট English-এ নিজের দিন বলা"
+   ],
+   "lines": [
+    {
+     "say": "এক, প্রতিদিন পনেরো মিনিট English podcast বা news শুনুন।",
+     "emo": "warm"
+    },
+    {
+     "say": "দুই, দিনে একটা Reading passage, ঘড়ি ধরে।",
+     "emo": "encouraging"
+    },
+    {
+     "say": "তিন, পাঁচটা নতুন word, নিজের sentence-এ লিখে।",
+     "emo": "warm"
+    },
+    {
+     "say": "চার, রাতে দুই মিনিট নিজের দিনটা English-এ বলুন।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "icon": "clock",
+   "to": 365,
+   "suffix": "",
+   "label": "দিন × ছোট্ট practice<br>= <em style='font-style:normal;color:#ffd34d'>বড় result</em>",
+   "lines": [
+    {
+     "say": "ছোট ছোট কাজ, কিন্তু তিনশো পঁয়ষট্টি দিন ধরে। এটাই আসল জাদু!",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "target",
+   "question": "২০২৭-এ আপনার target band কত?",
+   "lines": [
+    {
+     "say": "২০২৭-এ আপনার target band কত? Comment-এ লিখুন, আর Sikiboo follow করুন। Happy New Year!",
+     "emo": "excited"
+    }
+   ]
+  }
+ ],
+ "voice": "Puck"
+}

@@ -1,0 +1,114 @@
+{
+ "name": "r18_listening_small_mistakes",
+ "tag": "IELTS LISTENING",
+ "seed": 18,
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "headphones",
+   "head": "ঠিক শুনেও<br><em>answer ভুল?</em>",
+   "lines": [
+    {
+     "say": "ঠিকঠাক শুনলেন, তবুও Listening-এ answer ভুল? ছোট্ট কিছু ভুলেই এমন হয়!",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "01",
+   "icon": "ear",
+   "title": "Plural-এর <em>'s'</em> বাদ না",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "শুনলেন “books”, লিখলেন <b>book</b>",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "<b>books</b> — শেষের s খেয়াল করে",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Audio-তে books বললে, আপনি শুধু book লিখলে কিন্তু wrong।",
+     "emo": "curious"
+    },
+    {
+     "say": "তাই শব্দের শেষের s টা খেয়াল করে শুনুন।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "02",
+   "icon": "pen",
+   "title": "Spelling ভুল = <em>wrong</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "accomodation",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "accommodation",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Spelling ভুল হলেও answer wrong ধরা হয়।",
+     "emo": "warm"
+    },
+    {
+     "say": "তাই common word-এর spelling আজ থেকেই practice করুন।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "03",
+   "icon": "bulb",
+   "title": "Capital না small? <em>দুটোই চলে</em>",
+   "cards": [
+    {
+     "kind": "good",
+     "text": "LONDON",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "london",
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "say": "আর ভালো খবর, capital বা small letter, দুইভাবেই লেখা যায়।",
+     "emo": "excited"
+    },
+    {
+     "say": "অনেকে সব capital-এ লেখেন, যেন হাতের লেখা পরিষ্কার বোঝা যায়।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "headphones",
+   "question": "কোন word-এর spelling আপনি সবচেয়ে বেশি ভুল করেন?",
+   "lines": [
+    {
+     "say": "আপনি কোন word-এর spelling সবচেয়ে বেশি ভুল করেন? Comment-এ লিখুন, আর Sikiboo follow করুন!",
+     "emo": "warm"
+    }
+   ]
+  }
+ ],
+ "voice": "Puck"
+}

@@ -1,0 +1,96 @@
+{
+ "name": "r21_part2_past_present_future",
+ "tag": "IELTS SPEAKING",
+ "seed": 21,
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "clock",
+   "head": "Cue card-এ<br><em>৩০ সেকেন্ডেই</em> শেষ?",
+   "lines": [
+    {
+     "say": "Cue card-এ ত্রিশ সেকেন্ড বলেই কথা ফুরিয়ে যায়? এই trick টা try করুন!",
+     "emo": "curious"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "icon": "mic",
+   "to": 2,
+   "suffix": " মিনিট",
+   "label": "পর্যন্ত বলা যায় —<br>আগে ১ মিনিট prepare",
+   "lines": [
+    {
+     "say": "Part 2-তে এক মিনিট prepare করে, দুই মিনিট পর্যন্ত বলতে হয়।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "icon": "calendar",
+   "title": "Past → Present → <em>Future</em>",
+   "items": [
+    "Past: কবে, কীভাবে শুরু",
+    "Present: এখন কেমন, কেমন লাগে",
+    "Future: সামনে কী plan"
+   ],
+   "lines": [
+    {
+     "say": "Past, কবে, কীভাবে শুরু হয়েছিল।",
+     "emo": "excited"
+    },
+    {
+     "say": "Present, এখন সেটা কেমন, আপনার কেমন লাগে।",
+     "emo": "warm"
+    },
+    {
+     "say": "Future, সামনে এটা নিয়ে আপনার plan কী।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "Ex",
+   "icon": "book",
+   "title": "A book <em>you like</em>",
+   "cards": [
+    {
+     "kind": "good",
+     "text": "Past: Class 9-এ উপহার পাই",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "Present: এখনো মাঝে মাঝে পড়ি",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "Future: ছোট বোনকে দেব",
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "say": "যেমন, একটা প্রিয় বই। কবে পেলেন, এখন কেন ভালো লাগে, আর ভবিষ্যতে কাকে দেবেন।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "mic",
+   "question": "এই trick দিয়ে আজ কোন cue card practice করবেন?",
+   "lines": [
+    {
+     "say": "এই trick দিয়ে আজ কোন cue card practice করবেন? Comment করুন, আর Sikiboo follow করুন!",
+     "emo": "encouraging"
+    }
+   ]
+  }
+ ],
+ "voice": "Puck"
+}

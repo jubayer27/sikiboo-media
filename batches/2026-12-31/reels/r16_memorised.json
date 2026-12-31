@@ -1,0 +1,110 @@
+{
+ "name": "r16_memorised",
+ "tag": "IELTS SPEAKING",
+ "seed": 16,
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "mic",
+   "head": "মুখস্থ answer?<br><em>Score কমে যায়!</em>",
+   "lines": [
+    {
+     "say": "Speaking test-এ মুখস্থ answer দিচ্ছেন? এই একটা ভুলেই score কমে যায়!",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "01",
+   "icon": "ear",
+   "title": "Examiner ঠিকই <em>বুঝে ফেলেন</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "এক সুরে, খুব দ্রুত, রোবটের মতো বলা",
+     "at": 1
+    },
+    {
+     "kind": "good",
+     "text": "ভেবে ভেবে, নিজের মতো করে বলা",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Examiner কিন্তু সহজেই বুঝে ফেলেন কোনটা মুখস্থ।",
+     "emo": "curious"
+    },
+    {
+     "say": "মুখস্থ কথা শোনায় রোবটের মতো, একই সুরে, খুব দ্রুত।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "02",
+   "icon": "bubble",
+   "title": "প্রশ্ন ঘুরালেই <em>আটকে যান</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "প্রশ্ন একটু বদলালেও একই মুখস্থ উত্তর",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "যা জিজ্ঞেস করেছে, ঠিক সেটার উত্তর",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "আর প্রশ্নটা একটু ঘুরিয়ে করলেই মুখস্থ answer আর মেলে না।",
+     "emo": "curious"
+    },
+    {
+     "say": "তখন উত্তর off-topic হয়ে যায়, fluency-ও ভেঙে পড়ে।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "icon": "list",
+   "title": "তাহলে <em>কী করবেন?</em>",
+   "items": [
+    "শুধু keyword মনে রাখুন",
+    "নিজের real example দিন",
+    "Record করে নিজে শুনুন"
+   ],
+   "lines": [
+    {
+     "say": "তাহলে কী করবেন? পুরো sentence না, শুধু keyword মনে রাখুন।",
+     "emo": "encouraging"
+    },
+    {
+     "say": "নিজের জীবনের ছোট্ট একটা real example দিন।",
+     "emo": "warm"
+    },
+    {
+     "say": "আর phone-এ record করে নিজেই শুনুন।",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "bubble",
+   "question": "আপনি কি কখনো মুখস্থ answer দিয়েছেন? হ্যাঁ না না?",
+   "lines": [
+    {
+     "say": "আপনি কি কখনো মুখস্থ answer দিয়েছেন? Comment-এ লিখুন, আর Sikiboo follow করুন!",
+     "emo": "warm"
+    }
+   ]
+  }
+ ],
+ "voice": "Puck"
+}

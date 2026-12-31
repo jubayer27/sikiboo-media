@@ -1,0 +1,110 @@
+{
+ "name": "r17_task2_all_parts",
+ "tag": "IELTS WRITING",
+ "seed": 17,
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "paper",
+   "head": "সুন্দর essay,<br>তবুও <em>Band কম?</em>",
+   "lines": [
+    {
+     "say": "সুন্দর English-এ লিখলেন, তবুও Task 2-তে band কম এলো? কারণটা হয়তো এটা!",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "01",
+   "icon": "target",
+   "title": "প্রশ্নের <em>সব অংশের</em> উত্তর",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "Discuss both views… কিন্তু শুধু এক দিক লেখা",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "দুই view + নিজের opinion — তিনটাই",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Question-এ দুইটা view আর আপনার opinion চাইলে, তিনটাই লিখতে হবে।",
+     "emo": "curious"
+    },
+    {
+     "say": "একটা বাদ দিলেই Task Response-এ নম্বর কাটে।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "02",
+   "icon": "pen",
+   "title": "আগে <em>question ভাগ</em> করুন",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "একবার পড়েই লেখা শুরু",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "প্রতিটা অংশ underline করে plan",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "প্রতিটা প্রশ্নের জন্য আলাদা paragraph",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "লেখা শুরুর আগে question-এর প্রতিটা অংশ underline করুন।",
+     "emo": "encouraging"
+    },
+    {
+     "say": "দুইটা প্রশ্ন থাকলে, প্রতিটার জন্য আলাদা body paragraph রাখুন।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "03",
+   "icon": "bubble",
+   "title": "Opinion <em>লুকাবেন না</em>",
+   "cards": [
+    {
+     "kind": "good",
+     "text": "Introduction আর conclusion — দুই জায়গায় একই position",
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "say": "আর opinion চাইলে, introduction আর conclusion, দুই জায়গাতেই পরিষ্কার করে বলুন।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "paper",
+   "question": "কোন Task 2 question type আপনার সবচেয়ে কঠিন লাগে?",
+   "lines": [
+    {
+     "say": "আপনার কাছে কোন question type সবচেয়ে কঠিন? Comment করুন, আর Sikiboo follow করুন!",
+     "emo": "warm"
+    }
+   ]
+  }
+ ],
+ "voice": "Puck"
+}
