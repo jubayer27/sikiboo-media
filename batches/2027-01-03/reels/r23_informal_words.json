@@ -1,0 +1,114 @@
+{
+ "name": "r23_informal_words",
+ "tag": "IELTS WRITING",
+ "seed": 23,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "pen",
+   "head": "don't, kids,<br>a lot of?<br><em>Essay informal!</em>",
+   "lines": [
+    {
+     "say": "Writing-এ don't, kids, a lot of লিখছেন? আপনার essay কিন্তু informal শোনাচ্ছে!",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "01",
+   "icon": "paper",
+   "title": "Contraction <em>নয়</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "don't · can't · it's",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "do not · cannot · it is",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Task 2 একটা formal essay, তাই don't বা can't লিখবেন না।",
+     "emo": "curious"
+    },
+    {
+     "say": "পুরোটা লিখুন, do not, cannot।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "02",
+   "icon": "book",
+   "title": "Casual word <em>বদলান</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "a lot of · kids · get",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "many · children · receive / obtain",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "a lot of না লিখে লিখুন many, বা a large number of।",
+     "emo": "warm"
+    },
+    {
+     "say": "kids না, children। আর get-এর বদলে receive বা obtain।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "03",
+   "icon": "bulb",
+   "title": "প্রশ্ন নয়, <em>সরাসরি মত</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "\"So, what should we do?\"",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "\"Governments should therefore invest in…\"",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "Essay-র মাঝে প্রশ্ন ছুড়ে দেবেন না, যেমন, So what should we do?",
+     "emo": "curious"
+    },
+    {
+     "say": "তার বদলে সরাসরি নিজের মতটা লিখুন।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "bubble",
+   "question": "কোন informal word আপনি সবচেয়ে বেশি লিখে ফেলেন?",
+   "lines": [
+    {
+     "say": "কোন informal word আপনি সবচেয়ে বেশি লিখে ফেলেন? Comment করুন, আর Sikiboo follow করুন!",
+     "emo": "warm"
+    }
+   ]
+  }
+ ]
+}

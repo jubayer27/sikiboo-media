@@ -1,0 +1,64 @@
+{
+ "posts": [
+  {
+   "name": "s25_health_vocab",
+   "brand": "sikiboo",
+   "tag": "IELTS VOCABULARY",
+   "title_html": "Health topic-এর<br><span>৪টি useful word</span>",
+   "sub": "Writing Task 2 আর Speaking Part 3-এ কাজে লাগবে",
+   "items": [
+    [
+     "1",
+     "sedentary lifestyle",
+     "বসে বসে কাটানো জীবন — It can lead to obesity."
+    ],
+    [
+     "2",
+     "balanced diet",
+     "পুষ্টিকর, মিশ্র খাবার — Eat a balanced diet."
+    ],
+    [
+     "3",
+     "life expectancy",
+     "গড় আয়ু — Life expectancy has risen."
+    ],
+    [
+     "4",
+     "preventive healthcare",
+     "আগেই রোগ প্রতিরোধ — It saves money."
+    ]
+   ],
+   "note": "✍️ শুধু word না — পুরো sentence-এ practice করুন।"
+  },
+  {
+   "name": "g25_band_rounding",
+   "brand": "uniapply",
+   "tag": "IELTS SCORE",
+   "title_html": "Overall band<br><span>কীভাবে হিসাব হয়?</span>",
+   "sub": "IDP IELTS-এর official নিয়ম অনুযায়ী",
+   "items": [
+    [
+     "1",
+     "৪টা score-এর গড়",
+     "Listening + Reading + Writing + Speaking ÷ 4"
+    ],
+    [
+     "2",
+     ".25 হলে → পরের half band",
+     "যেমন 6.25 → <b>6.5</b>"
+    ],
+    [
+     "3",
+     ".75 হলে → পরের whole band",
+     "যেমন 6.75 → <b>7.0</b>"
+    ],
+    [
+     "4",
+     "বাকিগুলো → নিকটতম half band",
+     "6.5 + 6.5 + 5.5 + 6.0 = 6.125 → <b>6.0</b>"
+    ]
+   ],
+   "note": "ℹ️ অনেক university প্রতিটা section-এর minimum-ও চায় — requirement ভালো করে দেখুন।"
+  }
+ ]
+}

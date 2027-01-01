@@ -1,0 +1,111 @@
+{
+ "name": "r24_pie_chart_proportions",
+ "tag": "IELTS WRITING TASK 1",
+ "seed": 24,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "target",
+   "head": "Pie chart-এ<br><em>শুধু percent?</em>",
+   "lines": [
+    {
+     "say": "Pie chart-এ শুধু percent লিখে যাচ্ছেন? ভালো band-এর জন্য এটা যথেষ্ট না!",
+     "emo": "curious"
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "icon": "list",
+   "title": "Percent → <em>words</em>",
+   "items": [
+    "25% = a quarter",
+    "about 33% = roughly a third",
+    "50% = half",
+    "70% = the majority"
+   ],
+   "lines": [
+    {
+     "say": "পঁচিশ percent মানে, a quarter।",
+     "emo": "warm"
+    },
+    {
+     "say": "তেত্রিশ percent-এর কাছাকাছি হলে, roughly a third।",
+     "emo": "encouraging"
+    },
+    {
+     "say": "পঞ্চাশ percent মানে, half।",
+     "emo": "warm"
+    },
+    {
+     "say": "আর সত্তর percent হলে বলুন, the majority।",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "01",
+   "icon": "paper",
+   "title": "সংখ্যা নয়, <em>তুলনা</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "\"Food is 40%. Rent is 20%.\"",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "\"Food accounts for twice as much as rent.\"",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "শুধু সংখ্যা না, একটার সাথে আরেকটার তুলনা করুন।",
+     "emo": "curious"
+    },
+    {
+     "say": "যেমন, food accounts for twice as much as rent।",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "02",
+   "icon": "bulb",
+   "title": "Overview-তে <em>বড় ছবি</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "শুরুতেই সব সংখ্যা একসাথে",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "সবচেয়ে বড় আর সবচেয়ে ছোট অংশ আগে",
+     "at": 0
+    }
+   ],
+   "lines": [
+    {
+     "say": "আর overview-তে আগে বলুন, কোন অংশ সবচেয়ে বড়, কোনটা সবচেয়ে ছোট।",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "bubble",
+   "question": "Task 1-এ কোন chart আপনার কাছে সবচেয়ে কঠিন?",
+   "lines": [
+    {
+     "say": "Task 1-এ কোন chart আপনার কাছে সবচেয়ে কঠিন? Comment-এ লিখুন, আর Sikiboo follow করুন!",
+     "emo": "curious"
+    }
+   ]
+  }
+ ]
+}

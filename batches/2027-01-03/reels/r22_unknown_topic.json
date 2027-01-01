@@ -1,0 +1,110 @@
+{
+ "name": "r22_unknown_topic",
+ "tag": "IELTS SPEAKING",
+ "seed": 22,
+ "voice": "Puck",
+ "scenes": [
+  {
+   "type": "hook",
+   "icon": "mic",
+   "head": "Topic নিয়ে<br><em>কিছুই জানেন না?</em>",
+   "lines": [
+    {
+     "say": "Speaking-এ এমন প্রশ্ন এলো, যেটা নিয়ে কিছুই জানেন না? চুপ করে থাকবেন না!",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "01",
+   "icon": "bubble",
+   "title": "সৎভাবে <em>শুরু করুন</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "চুপ করে থাকা, বা শুধু \"I don't know.\"",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "\"Honestly, I don't know much about it, but I think…\"",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "প্রথমে সৎভাবে বলুন, যে এ বিষয়ে আপনি বেশি জানেন না।",
+     "emo": "warm"
+    },
+    {
+     "say": "যেমন, Honestly, I don't know much about it, but I think…",
+     "emo": "encouraging"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "num": "02",
+   "icon": "student",
+   "title": "নিজের জীবনের <em>সাথে জুড়ুন</em>",
+   "cards": [
+    {
+     "kind": "bad",
+     "text": "\"Gardening? No idea.\"",
+     "at": 0
+    },
+    {
+     "kind": "good",
+     "text": "\"My grandfather grows vegetables on our roof…\"",
+     "at": 1
+    }
+   ],
+   "lines": [
+    {
+     "say": "তারপর topic টাকে নিজের জীবনের সাথে জুড়ে দিন।",
+     "emo": "curious"
+    },
+    {
+     "say": "যেমন gardening? বলুন, দাদু ছাদে সবজি লাগান।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "check",
+   "icon": "list",
+   "title": "মনে <em>রাখুন</em>",
+   "items": [
+    "এটা knowledge test না",
+    "Examiner আপনার English শোনেন",
+    "ছোট example দিয়ে শেষ করুন"
+   ],
+   "lines": [
+    {
+     "say": "মনে রাখবেন, এটা knowledge test না, English test।",
+     "emo": "excited"
+    },
+    {
+     "say": "Examiner শুধু আপনার English শোনেন।",
+     "emo": "encouraging"
+    },
+    {
+     "say": "তাই একটা ছোট example দিয়ে answer শেষ করুন।",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "icon": "bubble",
+   "question": "কোন Speaking topic-এ আপনি সবচেয়ে বেশি আটকে যান?",
+   "lines": [
+    {
+     "say": "কোন Speaking topic-এ আপনি সবচেয়ে বেশি আটকে যান? Comment-এ লিখুন, আর Sikiboo follow করুন!",
+     "emo": "curious"
+    }
+   ]
+  }
+ ]
+}
