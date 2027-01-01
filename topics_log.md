@@ -139,3 +139,13 @@
 - GROUP: Health Declaration Form — no pre-arrival medical, screening within 7 days (text)
 - GROUP: IELTS Speaking — 4 assessment criteria, 25% each (graphic)
 - GROUP: IELTS Speaking Part 2 — Past-Present-Future trick (video, reused page Reel)
+
+## Batch 2027-01-03 (3–4 Jan 2027 — 4 free slots per channel; 6 already queued for 1–2 Jan)
+- PAGE: Vocabulary — health topic words (graphic)
+- PAGE: Speaking — answering a topic you know nothing about (Reel)
+- PAGE: Writing — informal words to avoid: contractions, casual words, rhetorical questions (Reel)
+- PAGE: Writing Task 1 — pie chart: proportions language, comparisons, overview (Reel)
+- GROUP: i-Kad — EMGS student ID card, RM50 in fee, replacement fees (text)
+- GROUP: IELTS overall band rounding — .25 / .75 rules (IDP) (graphic)
+- GROUP: IELTS Speaking — topic you know nothing about (video, reused page Reel)
+- GROUP: Tracking your EMGS application status — tracker, app, eVAL (text)
